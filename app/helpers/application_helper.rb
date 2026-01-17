@@ -13,7 +13,8 @@ module ApplicationHelper
     autolink: true,
     strikethrough: true,
     lax_html_blocks: true,
-    superscript: true
+    superscript: true,
+    footnotes: true
   ).freeze
 
   def title
